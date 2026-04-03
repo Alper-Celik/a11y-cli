@@ -1,0 +1,4 @@
+.direnv
+build
+.pre-commit-config.yaml
+.cache
