@@ -1,0 +1,7 @@
+version = 1
+
+# computer generated files.
+[[annotations]]
+path = ["flake.lock"]
+SPDX-FileCopyrightText = "NONE"
+SPDX-License-Identifier = "CC0-1.0"

@@ -15,24 +15,29 @@
   cli11,
   magic-enum,
   catch2_3,
+  sdbus-cpp_2,
+  ninja,
 }:
 stdenv.mkDerivation {
-  src = src;
+  inherit src;
   pname = "a11y-cli";
   version = "0.0.0";
   nativeBuildInputs = [
     cmake
-    # ninja
+    ninja
     pkg-config
   ];
 
   buildInputs = [
     microsoft-gsl
-    at-spi2-core
     nlohmann_json
     cli11
     magic-enum
     catch2_3
+    sdbus-cpp_2
+    at-spi2-core
   ];
+
+  # CLANGD_FLAGS = "--experimental-modules-support";
 
 }
